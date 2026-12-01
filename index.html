@@ -1,27 +1,263 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
+
 <head>
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1497405012844710"
-     crossorigin="anonymous"></script>
-    <title>JPG to Word Converter</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1">
+
+    <title>JPG to Word Converter | Download Word Documents</title>
+
+    <!-- Google AdSense -->
+    <script async
+        src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1497405012844710"
+        crossorigin="anonymous"></script>
+
     <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
         body {
             margin: 0;
             font-family: Arial, sans-serif;
+            background: #f5f7fb;
+            color: #222;
         }
+
+        header {
+            background: #174ea6;
+            color: white;
+            text-align: center;
+            padding: 25px 15px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+
+        header p {
+            margin-bottom: 0;
+        }
+
+        nav {
+            background: #123d82;
+            padding: 14px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        .section {
+            max-width: 1100px;
+            margin: 30px auto;
+            padding: 25px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        }
+
+        .section h2 {
+            color: #174ea6;
+            margin-top: 0;
+        }
+
         iframe {
             width: 100%;
-            height: 100vh;
+            height: 850px;
             border: none;
+            border-radius: 8px;
         }
+
+        .document-card {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 15px;
+            padding: 18px;
+            margin: 15px 0;
+            background: #f1f5fb;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+        }
+
+        .document-card h3 {
+            margin: 0;
+            font-size: 17px;
+        }
+
+        .download-btn {
+            background: #174ea6;
+            color: white;
+            padding: 11px 18px;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+            white-space: nowrap;
+        }
+
+        .download-btn:hover {
+            background: #0d3474;
+        }
+
+        footer {
+            background: #123d82;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 600px) {
+
+            .document-card {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 7px;
+            }
+
+            iframe {
+                height: 750px;
+            }
+
+        }
+
     </style>
+
 </head>
+
 <body>
 
-<iframe
-    src="https://jpg2word-euwhyuprmnjybhf2usgtqv.streamlit.app/?embed=true">
-</iframe>
+    <!-- HEADER -->
+
+    <header>
+
+        <h1>JPG to Word Converter</h1>
+
+        <p>Convert JPG Images into Editable Word Documents</p>
+
+    </header>
+
+
+    <!-- NAVIGATION -->
+
+    <nav>
+
+        <a href="#converter">Home</a>
+
+        <a href="#documents">Download Documents</a>
+
+    </nav>
+
+
+    <!-- JPG TO WORD CONVERTER -->
+
+    <section class="section" id="converter">
+
+        <h2>📄 JPG to Word Converter</h2>
+
+        <p>
+            Upload your JPG or PNG image and convert it
+            into an editable Word document.
+        </p>
+
+        <iframe
+            src="https://jpg2word-euwhyuprmnjybhf2usgtqv.streamlit.app/?embed=true">
+        </iframe>
+
+    </section>
+
+
+    <!-- DOWNLOAD WORD DOCUMENTS -->
+
+    <section class="section" id="documents">
+
+        <h2>📚 Download Word Documents</h2>
+
+        <p>
+            Download Word documents, notes and study materials.
+        </p>
+
+
+        <!-- DOCUMENT 1 -->
+
+        <div class="document-card">
+
+            <div>
+                <h3>📄 VTU Notes</h3>
+                <p>Download VTU study notes.</p>
+            </div>
+
+            <a class="download-btn"
+               href="documents/VTU_Notes.docx"
+               download>
+                Download
+            </a>
+
+        </div>
+
+
+        <!-- DOCUMENT 2 -->
+
+        <div class="document-card">
+
+            <div>
+                <h3>📄 Question Bank</h3>
+                <p>Download question bank.</p>
+            </div>
+
+            <a class="download-btn"
+               href="documents/Question_Bank.docx"
+               download>
+                Download
+            </a>
+
+        </div>
+
+
+        <!-- DOCUMENT 3 -->
+
+        <div class="document-card">
+
+            <div>
+                <h3>📄 Study Material</h3>
+                <p>Download study materials.</p>
+            </div>
+
+            <a class="download-btn"
+               href="documents/Study_Material.docx"
+               download>
+                Download
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            © 2026 JPG to Word Converter.
+            All Rights Reserved.
+        </p>
+
+    </footer>
 
 </body>
+
 </html>
