@@ -95,5 +95,6 @@ try:
         total_users
     )
 
-except Exception:
-    st.warning("Conversion counter is temporarily unavailable.")
+except Exception as e:
+    st.error("Supabase Counter Error:")
+    st.code(str(e))
