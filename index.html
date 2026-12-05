@@ -5,10 +5,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <title>JPG to Word Converter | Download Word Documents</title>
+    <title>JPG to Word Converter | VTU Notes & Question Papers</title>
 
     <meta name="description"
-          content="Convert JPG and PNG images into editable Word documents online. Download VTU question papers and study materials.">
+        content="Convert JPG and PNG images into editable Word documents online. Download VTU previous year question papers, notes and study materials.">
 
     <!-- Google AdSense -->
     <script async
@@ -20,62 +20,123 @@
             box-sizing: border-box;
         }
 
+        html {
+            scroll-behavior: smooth;
+        }
+
         body {
             margin: 0;
             font-family: Arial, sans-serif;
-            background: #f5f7fb;
-            color: #222;
+            background: #f4f7fc;
+            color: #253047;
+            line-height: 1.6;
         }
 
+        /* HEADER */
+
         header {
-            background: #174ea6;
+            background: linear-gradient(135deg, #174ea6, #3278d5);
             color: white;
             text-align: center;
-            padding: 25px 15px;
+            padding: 35px 15px;
         }
 
         header h1 {
             margin: 0;
-            font-size: 28px;
+            font-size: 32px;
         }
 
         header p {
-            margin-bottom: 0;
+            margin: 8px 0 0;
+            font-size: 16px;
+            color: #e6efff;
         }
+
+        /* NAVIGATION */
 
         nav {
             background: #123d82;
-            padding: 14px;
+            padding: 13px;
             text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
         }
 
         nav a {
             color: white;
             text-decoration: none;
-            margin: 0 15px;
+            margin: 0 18px;
             font-weight: bold;
+            font-size: 14px;
         }
 
+        nav a:hover {
+            color: #bcd8ff;
+        }
+
+        /* MAIN CONTAINER */
+
         .section {
-            max-width: 1100px;
-            margin: 30px auto;
+            max-width: 1050px;
+            margin: 25px auto;
             padding: 25px;
             background: white;
-            border-radius: 10px;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+            border-radius: 14px;
+            box-shadow: 0 4px 18px rgba(30, 60, 100, 0.07);
         }
 
         .section h2 {
             color: #174ea6;
             margin-top: 0;
+            font-size: 23px;
         }
 
-        iframe {
-            display: block;
+        .section-intro {
+            color: #64748b;
+            margin-bottom: 20px;
+        }
+
+        /* CONVERTER */
+
+        .converter-section {
+            max-width: 950px;
+            padding: 22px;
+        }
+
+        .converter-heading {
+            text-align: center;
+        }
+
+        .converter-heading p {
+            color: #64748b;
+            margin-bottom: 15px;
+        }
+
+        .converter-frame {
             width: 100%;
-            height: 900px;
-            border: none;
-            border-radius: 8px;
+            height: 600px;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            display: block;
+            background: #fff;
+        }
+
+        /* DOWNLOAD CARDS */
+
+        .download-category {
+            margin-top: 28px;
+        }
+
+        .download-category h3 {
+            color: #174ea6;
+            font-size: 20px;
+            margin-bottom: 5px;
+        }
+
+        .category-description {
+            color: #64748b;
+            margin-top: 0;
         }
 
         .document-card {
@@ -83,166 +144,249 @@
             justify-content: space-between;
             align-items: center;
             gap: 15px;
-            padding: 18px;
-            margin: 15px 0;
-            background: #f1f5fb;
-            border-radius: 8px;
-            border: 1px solid #ddd;
+            padding: 18px 20px;
+            margin: 13px 0;
+            background: #f7faff;
+            border: 1px solid #e1eaf7;
+            border-radius: 10px;
+            transition: 0.2s;
         }
 
-        .document-card h3,
-        .document-card h4 {
+        .document-card:hover {
+            border-color: #8bb5f2;
+            transform: translateY(-2px);
+        }
+
+        .document-info h4 {
             margin: 0;
-            font-size: 17px;
+            font-size: 16px;
+            color: #253047;
+        }
+
+        .document-info p {
+            margin: 4px 0 0;
+            font-size: 14px;
+            color: #64748b;
         }
 
         .download-btn {
-            background: #174ea6;
+            display: inline-block;
+            background: #1760bd;
             color: white;
-            padding: 11px 18px;
+            padding: 10px 17px;
             text-decoration: none;
-            border-radius: 6px;
+            border-radius: 7px;
             font-weight: bold;
+            font-size: 14px;
             white-space: nowrap;
+            transition: 0.2s;
         }
 
         .download-btn:hover {
-            background: #0d3474;
+            background: #103f82;
         }
+
+        /* VISITOR COUNTER */
+
+        .visitor-section {
+            text-align: center;
+            padding: 22px;
+        }
+
+        .visitor-section h2 {
+            margin-bottom: 5px;
+        }
+
+        .visitor-section p {
+            color: #64748b;
+        }
+
+        /* FOOTER */
 
         footer {
             background: #123d82;
             color: white;
             text-align: center;
-            padding: 20px;
-            margin-top: 40px;
+            padding: 25px 15px;
+            margin-top: 35px;
         }
 
+        footer p {
+            margin: 5px 0;
+            font-size: 14px;
+        }
+
+        /* MOBILE DESIGN */
+
         @media (max-width: 600px) {
+
+            header {
+                padding: 27px 12px;
+            }
+
+            header h1 {
+                font-size: 25px;
+            }
+
+            nav {
+                padding: 12px 5px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px 9px;
+                font-size: 13px;
+            }
+
             .section {
-                margin: 15px;
+                margin: 15px 10px;
                 padding: 18px;
+                border-radius: 10px;
+            }
+
+            .section h2 {
+                font-size: 20px;
+            }
+
+            .converter-section {
+                padding: 15px;
+            }
+
+            .converter-frame {
+                height: 500px;
             }
 
             .document-card {
                 flex-direction: column;
                 align-items: flex-start;
+                padding: 16px;
             }
 
-            nav a {
-                display: inline-block;
-                margin: 7px;
-            }
-
-            iframe {
-                height: 750px;
+            .download-btn {
+                width: 100%;
+                text-align: center;
             }
         }
     </style>
+
 </head>
 
 <body>
 
     <!-- HEADER -->
+
     <header>
         <h1>JPG to Word Converter</h1>
-        <p>Convert JPG Images into Editable Word Documents</p>
+        <p>Convert Images into Editable Word Documents</p>
     </header>
 
     <!-- NAVIGATION -->
+
     <nav>
         <a href="#converter">Home</a>
-        <a href="#documents">Download Documents</a>
+        <a href="#documents">Question Papers & Notes</a>
+        <a href="#visitors">Visitors</a>
     </nav>
 
-    <!-- JPG TO WORD CONVERTER -->
-    <section class="section" id="converter">
+    <!-- CONVERTER SECTION -->
 
-        <h2>📄 JPG to Word Converter</h2>
+    <section class="section converter-section" id="converter">
 
-        <p>
-            Upload your JPG or PNG image and convert it
-            into an editable Word document.
-        </p>
+        <div class="converter-heading">
 
-        <!-- STREAMLIT APP -->
+            <h2>📄 JPG to Word Converter</h2>
+
+            <p>
+                Upload your JPG or PNG image and convert it
+                into an editable Word document.
+            </p>
+
+        </div>
+
         <iframe
+            class="converter-frame"
             src="https://jpg2word-euwhyuprmnjybhf2usgtqv.streamlit.app/?embed=true"
-            title="JPG to Word Converter">
+            title="JPG to Word Converter"
+            loading="lazy">
         </iframe>
 
     </section>
 
     <!-- DOWNLOAD SECTION -->
+
     <section class="section" id="documents">
 
         <h2>📚 Learning Resources & Downloads</h2>
 
-        <p>
-            Access VTU previous year question papers and study materials.
+        <p class="section-intro">
+            Access VTU previous year question papers,
+            study materials and useful learning resources.
         </p>
 
-        <!-- VTU QUESTION PAPERS -->
+        <!-- QUESTION PAPERS -->
+
         <div class="download-category">
 
-            <h2>📝 VTU Question Papers</h2>
+            <h3>📝 VTU Question Papers</h3>
 
-            <p>
+            <p class="category-description">
                 Previous year question papers for exam preparation.
             </p>
 
-            <div class="semester-box">
+            <div class="document-card">
 
-                <h3>📘 5th Semester EVF QP</h3>
-
-                <div class="document-card">
-                    <div class="document-info">
-                        <h4>June / July 2025</h4>
-                        <p>VTU Previous Year Question Paper</p>
-                    </div>
-
-                    <a class="download-btn"
-                       href="/documents/JUNE_JULY_2025.docx"
-                       download>
-                       ⬇ Download
-                    </a>
+                <div class="document-info">
+                    <h4>📘 June / July 2025</h4>
+                    <p>5th Semester EVF – VTU Question Paper</p>
                 </div>
 
-                <div class="document-card">
-                    <div class="document-info">
-                        <h4>December / January 2026</h4>
-                        <p>VTU Previous Year Question Paper</p>
-                    </div>
-
-                    <a class="download-btn"
-                       href="/documents/DEC_JAN_2026.docx"
-                       download>
-                       ⬇ Download
-                    </a>
-                </div>
-
-                <div class="document-card">
-                    <div class="document-info">
-                        <h4>December / January 2025</h4>
-                        <p>VTU Previous Year Question Paper</p>
-                    </div>
-
-                    <a class="download-btn"
-                       href="/documents/DEC_JAN_2025.docx"
-                       download>
-                       ⬇ Download
-                    </a>
-                </div>
+                <a class="download-btn"
+                   href="/documents/JUNE_JULY_2025.docx"
+                   download>
+                    ⬇ Download
+                </a>
 
             </div>
+
+            <div class="document-card">
+
+                <div class="document-info">
+                    <h4>📘 December / January 2026</h4>
+                    <p>5th Semester EVF – VTU Question Paper</p>
+                </div>
+
+                <a class="download-btn"
+                   href="/documents/DEC_JAN_2026.docx"
+                   download>
+                    ⬇ Download
+                </a>
+
+            </div>
+
+            <div class="document-card">
+
+                <div class="document-info">
+                    <h4>📘 December / January 2025</h4>
+                    <p>5th Semester EVF – VTU Question Paper</p>
+                </div>
+
+                <a class="download-btn"
+                   href="/documents/DEC_JAN_2025.docx"
+                   download>
+                    ⬇ Download
+                </a>
+
+            </div>
+
         </div>
 
         <!-- STUDY MATERIALS -->
+
         <div class="download-category">
 
-            <h2>📖 Study Materials & Notes</h2>
+            <h3>📖 Study Materials & Notes</h3>
 
-            <p>
+            <p class="category-description">
                 Download useful notes and learning materials.
             </p>
 
@@ -256,33 +400,43 @@
                 <a class="download-btn"
                    href="/documents/FuelCell.docx"
                    download>
-                   ⬇ Download
+                    ⬇ Download
                 </a>
 
             </div>
 
         </div>
 
-    </sec<!-- VISITOR COUNTER -->
+    </section>
 
-<section class="section" style="text-align:center;">
-    <h2>👥 Website Visitors</h2>
-    <p>Thank you for visiting our website!</p>
+    <!-- VISITOR COUNTER -->
 
-    <a href='https://www.versicherungen.at/fahrrad-e-bike-garantieversicherung/'>Neuwertversicherung Fahrrad</a>
-    <script type='text/javascript' src='https://www.freevisitorcounters.com/auth.php?id=89d02137cbe363582d4ab84fa033d829456e9698'>
-        
-    </script>
-<script type="text/javascript" src="https://freevisitorcounters.com/en/home/counter/1721521/t/5"></script>
-</section>tion>
+    <section class="section visitor-section" id="visitors">
+
+        <h2>👥 Website Visitors</h2>
+
+        <p>Thank you for visiting our website!</p>
+
+        <script type="text/javascript"
+            src="https://www.freevisitorcounters.com/auth.php?id=89d02137cbe363582d4ab84fa033d829456e9698">
+        </script>
+
+        <script type="text/javascript"
+            src="https://freevisitorcounters.com/en/home/counter/1721521/t/5">
+        </script>
+
+    </section>
 
     <!-- FOOTER -->
+
     <footer>
-        <p>
-            © 2026 JPG to Word Converter.
-            All Rights Reserved.
-        </p>
+
+        <p>© 2026 JPG to Word Converter. All Rights Reserved.</p>
+
+        <p>Online Image Converter | VTU Question Papers | Study Materials</p>
+
     </footer>
 
 </body>
 </html>
+```
