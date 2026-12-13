@@ -191,6 +191,73 @@
             background: #103f82;
         }
 
+        /* ORIGINAL INFORMATION SECTIONS */
+
+        .content-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 16px;
+            margin-top: 18px;
+        }
+
+        .content-card {
+            background: #f7faff;
+            border: 1px solid #e1eaf7;
+            border-radius: 10px;
+            padding: 17px;
+        }
+
+        .content-card h3 {
+            color: #174ea6;
+            margin: 0 0 7px;
+            font-size: 17px;
+        }
+
+        .content-card p {
+            margin: 0;
+            color: #52627a;
+            font-size: 14px;
+        }
+
+        .content-list {
+            padding-left: 22px;
+            margin-bottom: 0;
+        }
+
+        .content-list li {
+            margin: 7px 0;
+        }
+
+        .faq-item {
+            padding: 14px 0;
+            border-bottom: 1px solid #e5edf7;
+        }
+
+        .faq-item:last-child {
+            border-bottom: 0;
+        }
+
+        .faq-item h3 {
+            color: #253047;
+            font-size: 16px;
+            margin: 0 0 5px;
+        }
+
+        .faq-item p {
+            margin: 0;
+            color: #64748b;
+        }
+
+        .text-link {
+            color: #1760bd;
+            font-weight: bold;
+        }
+
+        footer a {
+            color: #e6efff;
+            margin: 0 8px;
+        }
+
         /* VISITOR COUNTER */
 
         .visitor-section {
@@ -239,8 +306,8 @@
 
             nav a {
                 display: inline-block;
-                margin: 5px 9px;
-                font-size: 13px;
+                margin: 5px 7px;
+                font-size: 12px;
             }
 
             .section {
@@ -289,8 +356,11 @@
 
     <nav>
         <a href="#converter">Home</a>
+        <a href="#how-it-works">How It Works</a>
         <a href="#documents">Question Papers & Notes</a>
-        <a href="#visitors">Visitors</a>
+        <a href="#faq">FAQs</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
     </nav>
 
     <!-- CONVERTER SECTION -->
@@ -315,6 +385,186 @@
             loading="lazy">
         </iframe>
 
+    </section>
+
+    <!-- HOW THE CONVERTER WORKS -->
+    <section class="section" id="how-it-works">
+        <h2>How to Convert a JPG or PNG Image into a Word Document</h2>
+        <p>
+            This free online tool helps turn text visible in an image into editable
+            text in a Microsoft Word document. It uses optical character recognition
+            (OCR) to identify printed characters in the image and place the extracted
+            text into a DOCX file.
+        </p>
+
+        <div class="content-grid">
+            <div class="content-card">
+                <h3>1. Choose an image</h3>
+                <p>Select a JPG, JPEG or PNG image from your device using the file uploader in the converter above.</p>
+            </div>
+            <div class="content-card">
+                <h3>2. Extract the text</h3>
+                <p>The converter reads the text it can recognise from the uploaded image. Clear, well-lit images usually produce better results.</p>
+            </div>
+            <div class="content-card">
+                <h3>3. Download the Word file</h3>
+                <p>Use the download option in the converter to save the generated DOCX document and edit the extracted text.</p>
+            </div>
+        </div>
+
+        <h3>Tips for better conversion results</h3>
+        <ul class="content-list">
+            <li>Use a sharp image with good lighting and strong contrast between the text and background.</li>
+            <li>Keep the page straight and make sure the complete text is visible in the image.</li>
+            <li>Use a higher-resolution image when the original text is small.</li>
+            <li>Check the downloaded Word document and correct any OCR mistakes before using or sharing it.</li>
+            <li>Printed text is generally easier to recognise than handwriting, decorative fonts or very low-quality scans.</li>
+        </ul>
+
+        <p>
+            <strong>Important:</strong> OCR is an automated recognition process. It may
+            misread characters, numbers, tables, equations or unusual layouts. Always
+            proofread the converted document. Do not upload confidential or sensitive
+            documents unless you are comfortable using this online conversion service.
+        </p>
+    </section>
+
+    <!-- INFORMATION ABOUT THE LEARNING RESOURCES -->
+    <section class="section">
+        <h2>Using the VTU Question Papers and Study Materials</h2>
+        <p>
+            The resources listed on this website are organised to make it easier for
+            students to find the available semester-wise question papers and study
+            material. The download section currently includes 5th Semester EVF
+            question papers, a 3rd Semester AEC question paper and Fuel Cell notes.
+        </p>
+        <div class="content-grid">
+            <div class="content-card">
+                <h3>5th Semester – EVF</h3>
+                <p>Find the listed June/July 2025 and December/January examination papers, along with the December/January 2026 paper.</p>
+            </div>
+            <div class="content-card">
+                <h3>3rd Semester – AEC</h3>
+                <p>Use the available AEC question paper as a reference while preparing and revising course topics.</p>
+            </div>
+            <div class="content-card">
+                <h3>Fuel Cell Notes</h3>
+                <p>Download the available Fuel Cell notes identified as Electric Vehicle Fundamentals – Module 5.</p>
+            </div>
+        </div>
+        <h3>How to use previous question papers</h3>
+        <ul class="content-list">
+            <li>First, check that the subject and semester match your current course.</li>
+            <li>Try answering each question yourself before referring to notes or solutions.</li>
+            <li>Use repeated topics to guide revision, but do not assume that a previous question will appear in a future examination.</li>
+            <li>Always compare your preparation with the latest official VTU syllabus, scheme and examination instructions.</li>
+        </ul>
+        <p>
+            These downloads are provided as study references. Students should verify
+            course codes, syllabus coverage and examination updates with the official
+            university or college sources.
+        </p>
+    </section>
+
+    <!-- FREQUENTLY ASKED QUESTIONS -->
+    <section class="section" id="faq">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-item">
+            <h3>Is the JPG to Word converter free to use?</h3>
+            <p>The converter is provided as an online tool on this website. Any usage limits or availability may depend on the converter service.</p>
+        </div>
+        <div class="faq-item">
+            <h3>Which image formats can I upload?</h3>
+            <p>The converter accepts JPG, JPEG and PNG image files.</p>
+        </div>
+        <div class="faq-item">
+            <h3>Will the converted Word document look exactly like the image?</h3>
+            <p>Not necessarily. OCR extracts recognised text; the original image layout, columns, tables and formatting may not be reproduced exactly.</p>
+        </div>
+        <div class="faq-item">
+            <h3>Why should I proofread the converted document?</h3>
+            <p>OCR can confuse similar-looking characters or miss text in blurred, rotated or low-resolution images. Review the document before relying on it.</p>
+        </div>
+        <div class="faq-item">
+            <h3>Where can I find VTU question papers?</h3>
+            <p>Open the Learning Resources &amp; Downloads section and select the available semester and subject paper.</p>
+        </div>
+        <div class="faq-item">
+            <h3>Are the listed question papers a guarantee of future exam questions?</h3>
+            <p>No. Previous papers are revision references only. Follow the latest official syllabus and examination guidance.</p>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+        <h2>About JPG to Word Converter</h2>
+        <p>
+            JPG to Word Converter is an educational resource website that brings
+            together an online image-to-text conversion tool and selected VTU
+            question papers and study materials. The aim is to help visitors convert
+            text from image files into editable Word documents and access the
+            learning resources listed on the site.
+        </p>
+        <p>
+            The converter uses OCR technology to recognise text in supported image
+            files. The downloadable academic resources are grouped by the semester
+            or topic shown in their descriptions. The website may add or update
+            resources over time.
+        </p>
+        <p>
+            This website is an independent learning resource and is not an official
+            VTU website. Please confirm academic information and examination
+            requirements with official university or college sources.
+        </p>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+        <h2>Contact and Feedback</h2>
+        <p>
+            If you find a broken download link, notice an incorrect file description
+            or have feedback about the website, you can contact the site maintainer
+            through the project's GitHub repository.
+        </p>
+        <p>
+            <a class="text-link" href="https://github.com/ravibagade/jpg2word/issues" target="_blank" rel="noopener noreferrer">
+                Visit the GitHub project and report an issue
+            </a>
+        </p>
+        <p>Please include the page or file name and describe the problem so it can be checked.</p>
+    </section>
+
+    <!-- PRIVACY NOTICE -->
+    <section class="section" id="privacy">
+        <h2>Privacy Notice</h2>
+        <p>
+            This website uses third-party services to provide parts of its
+            functionality, including the embedded image converter, visitor counter
+            and Google advertising. Those services may process technical information
+            such as browser or device data as described in their own privacy
+            policies.
+        </p>
+        <p>
+            When you use the converter, the image you select is sent to the
+            conversion application so that text can be recognised. Do not upload
+            passwords, financial records, identity documents or other confidential
+            information.
+        </p>
+        <p>
+            Google and its advertising partners may use cookies or similar
+            technologies to serve, measure or personalise advertisements, subject
+            to your settings and applicable requirements. You can review Google's
+            information about
+            <a class="text-link" href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">advertising technologies</a>
+            and
+            <a class="text-link" href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">privacy practices</a>.
+        </p>
+        <p>
+            This notice is a general description of the services used on this
+            website, not a statement that uploaded files are stored for a particular
+            period or automatically deleted. Please also review the privacy
+            information of the third-party services you use.
+        </p>
     </section>
 
     <!-- DOWNLOAD SECTION -->
@@ -468,6 +718,8 @@
         <p>© 2026 JPG to Word Converter. All Rights Reserved.</p>
 
         <p>Online Image Converter | VTU Question Papers | Study Materials</p>
+
+        <p><a href="#about">About</a> | <a href="#contact">Contact</a> | <a href="#privacy">Privacy Notice</a></p>
 
     </footer>
 
