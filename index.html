@@ -3,18 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-
     <title>JPG to Word Converter | VTU Notes & Question Papers</title>
-
     <meta name="description"
         content="Convert JPG and PNG images into editable Word documents online. Download VTU previous year question papers, notes and study materials.">
-
-    <!-- Google AdSense -->
+<!-- Google AdSense -->
     <script async
         src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1497405012844710"
         crossorigin="anonymous"></script>
-
-    <style>
+<style>
         * {
             box-sizing: border-box;
         }
@@ -190,8 +186,7 @@
         .download-btn:hover {
             background: #103f82;
         }
-
-        /* ORIGINAL INFORMATION SECTIONS */
+    /* ORIGINAL INFORMATION SECTIONS */
 
         .content-grid {
             display: grid;
@@ -339,6 +334,51 @@
                 text-align: center;
             }
         }
+
+        /* COLLAPSIBLE EVF QUESTION PAPERS TAB */
+        .qp-tab {
+            background: #ffffff;
+            border: 1px solid #dbe3f0;
+            border-radius: 12px;
+            margin: 20px 0;
+            padding: 15px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+        }
+
+        .qp-tab summary {
+            background: #174ea6;
+            color: white;
+            padding: 16px 20px;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            list-style: none;
+        }
+
+        .qp-tab summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .qp-tab summary::after {
+            content: "+";
+            float: right;
+            font-size: 22px;
+            line-height: 1;
+        }
+
+        .qp-tab[open] summary::after {
+            content: "−";
+        }
+
+        .qp-tab[open] summary {
+            margin-bottom: 15px;
+        }
+
+        .qp-tab .document-card {
+            margin: 12px 0;
+        }
+
     </style>
 
 </head>
@@ -578,46 +618,37 @@
             study materials and useful learning resources.
         </p>
 
-        <!-- QUESTION PAPERS -->
+        <!-- 5TH SEMESTER EVF QUESTION PAPERS: COLLAPSIBLE TAB -->
 
         <div class="download-category">
+            <details class="qp-tab">
+                <summary>📘 EVF QPs – 5th Semester</summary>
 
-            <h3>📝 5th Semester VTU Question Papers</h3>
+                <div class="document-card">
+                    <div class="document-info">
+                        <h4>📄 June / July 2025</h4>
+                        <p>Electric Vehicle Fundamentals – VTU Question Paper</p>
+                    </div>
+                    <a class="download-btn" href="/documents/JUNE_JULY_2025.pdf" download>⬇ Download PDF</a>
+                </div>
 
-            <p class="category-description">
-                Previous year question papers for 5th semester exam preparation.
-            </p>
+                <div class="document-card">
+                    <div class="document-info">
+                        <h4>📄 December / January 2026</h4>
+                        <p>Electric Vehicle Fundamentals – VTU Question Paper</p>
+                    </div>
+                    <a class="download-btn" href="/documents/DEC_JAN_2026.pdf" download>⬇ Download PDF</a>
+                </div>
 
-
-.qp-tab {
-    background: #ffffff;
-    border: 1px solid #dbe3f0;
-    border-radius: 12px;
-    margin: 20px 0;
-    padding: 15px;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
-}
-
-.qp-tab summary {
-    background: #174ea6;
-    color: white;
-    padding: 16px 20px;
-    border-radius: 8px;
-    font-size: 18px;
-    font-weight: bold;
-    cursor: pointer;
-}
-
-.qp-tab[open] summary {
-    margin-bottom: 15px;
-}
-
-.qp-tab .document-card {
-    margin: 12px 0;
-}
-
-</div>
-
+                <div class="document-card">
+                    <div class="document-info">
+                        <h4>📄 December / January 2025</h4>
+                        <p>Electric Vehicle Fundamentals (BEE515C) – VTU Question Paper</p>
+                    </div>
+                    <a class="download-btn" href="/documents/DEC_JAN_2025.pdf" download>⬇ Download PDF</a>
+                </div>
+            </details>
+        </div>
 
         <!-- 3RD SEMESTER QUESTION PAPERS -->
 
@@ -649,114 +680,26 @@
         <!-- STUDY MATERIALS -->
 
         <div class="download-category">
-
             <h3>📖 Study Materials & Notes</h3>
-
-            <p class="category-description">
-                Download useful notes and learning materials.
-            </p>
+            <p class="category-description">Download useful notes and learning materials.</p>
 
             <div class="document-card">
+                <div class="document-info">
+                    <h4>📄 Electric Vehicle Fundamentals (BEE515C)</h4>
+                    <p>⚡ Module 5 – Fuel Cell Notes</p>
+                    <p>📝 Downloadable Word Document</p>
+                </div>
+                <a class="download-btn" href="/documents/FuelCell.docx" download>⬇ Download Notes</a>
+            </div>
 
-       
-<style>
-.document-card {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 20px;
-    background: #ffffff;
-    border: 1px solid #e2e8f0;
-    border-radius: 12px;
-    padding: 20px;
-    margin: 15px 0;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
-    transition: 0.3s ease;
-}
-
-.document-card:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 8px 20px rgba(23, 78, 166, 0.12);
-    border-color: #174ea6;
-}
-
-.document-info h4 {
-    color: #174ea6;
-    font-size: 18px;
-    margin: 0 0 10px;
-}
-
-.document-info p {
-    color: #64748b;
-    font-size: 14px;
-    margin: 0;
-    line-height: 1.6;
-}
-
-.download-btn {
-    background: linear-gradient(135deg, #174ea6, #2563eb);
-    color: white;
-    text-decoration: none;
-    padding: 11px 20px;
-    border-radius: 8px;
-    font-size: 14px;
-    font-weight: 600;
-    white-space: nowrap;
-    transition: 0.3s;
-}
-
-.download-btn:hover {
-    background: #123d82;
-    transform: scale(1.04);
-}
-
-/* Mobile Responsive */
-@media (max-width: 600px) {
-    .document-card {
-        flex-direction: column;
-        align-items: flex-start;
-        padding: 18px;
-    }
-
-    .download-btn {
-        width: 100%;
-        text-align: center;
-        box-sizing: border-box;
-    }
-}
-</style>
-
-<!-- Fuel Cell Notes -->
-<div class="document-card">
-    <div class="document-info">
-        <h4>📄 Electric Vehicle Fundamentals (BEE515C)</h4>
-        <p>⚡ Module 5 – Fuel Cell Notes</p>
-        <p>📝 Downloadable Word Document</p>
-    </div>
-
-    <a class="download-btn"
-       href="/documents/FuelCell.docx"
-       download>
-        ⬇ Download Notes
-    </a>
-</div>
-
-<!-- Analog Electronic Circuits Notes -->
-<div class="document-card">
-    <div class="document-info">
-        <h4>📘 Analog Electronic Circuits (BEE303)</h4>
-        <p>📚 Module 4 – AEC Notes</p>
-        <p>📝 Downloadable PDF Document</p>
-    </div>
-
-    <a class="download-btn"
-       href="/documents/AEC-MODULE4-NOTES.pdf"
-       download>
-        ⬇ Download Notes
-    </a>
-</div>
-
-
+            <div class="document-card">
+                <div class="document-info">
+                    <h4>📘 Analog Electronic Circuits (BEE303)</h4>
+                    <p>📚 Module 4 – AEC Notes</p>
+                    <p>📝 Downloadable PDF Document</p>
+                </div>
+                <a class="download-btn" href="/documents/AEC-MODULE4-NOTES.pdf" download>⬇ Download Notes</a>
+            </div>
         </div>
 
     </section>
