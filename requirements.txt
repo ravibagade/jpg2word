@@ -1,8 +1,5 @@
 streamlit
-
 pytesseract
-
 Pillow
-
 python-docx
-supabase
+openai
