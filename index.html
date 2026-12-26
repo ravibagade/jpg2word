@@ -676,30 +676,104 @@
 
             <div class="document-card">
 
-                <div class="document-info">
-                    <h4>📄 Fuel Cell Notes</h4>
-                    <p>Electric Vehicle Fundamentals – Module 5</p>
-                </div>
+       
+<style>
+.document-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 15px 0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    transition: 0.3s ease;
+}
 
-                <a class="download-btn"
-                   href="/documents/FuelCell.docx"
-                   download>
-                    ⬇ Download
-                </a>
+.document-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(23, 78, 166, 0.12);
+    border-color: #174ea6;
+}
 
-            </div>
-             <div class="document-info">
-                    <h4>📄 Analog Electronic Circuits BEE303 notes</h4>
-                    <p>Electric Vehicle Fundamentals – Module 5</p>
-                </div>
+.document-info h4 {
+    color: #174ea6;
+    font-size: 18px;
+    margin: 0 0 10px;
+}
 
-                <a class="download-btn"
-                   href="/documents/AEC-MODULE4-NOTES.pdf"
-                   download>
-                    ⬇ Download
-                </a>
+.document-info p {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0;
+    line-height: 1.6;
+}
 
-            </div>
+.download-btn {
+    background: linear-gradient(135deg, #174ea6, #2563eb);
+    color: white;
+    text-decoration: none;
+    padding: 11px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+    transition: 0.3s;
+}
+
+.download-btn:hover {
+    background: #123d82;
+    transform: scale(1.04);
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    .document-card {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 18px;
+    }
+
+    .download-btn {
+        width: 100%;
+        text-align: center;
+        box-sizing: border-box;
+    }
+}
+</style>
+
+<!-- Fuel Cell Notes -->
+<div class="document-card">
+    <div class="document-info">
+        <h4>📄 Electric Vehicle Fundamentals</h4>
+        <p>⚡ Module 5 – Fuel Cell Notes</p>
+        <p>📝 Downloadable Word Document</p>
+    </div>
+
+    <a class="download-btn"
+       href="/documents/FuelCell.docx"
+       download>
+        ⬇ Download Notes
+    </a>
+</div>
+
+<!-- Analog Electronic Circuits Notes -->
+<div class="document-card">
+    <div class="document-info">
+        <h4>📘 Analog Electronic Circuits (BEE303)</h4>
+        <p>📚 Module 4 – AEC Notes</p>
+        <p>📝 Downloadable PDF Document</p>
+    </div>
+
+    <a class="download-btn"
+       href="/documents/AEC-MODULE4-NOTES.pdf"
+       download>
+        ⬇ Download Notes
+    </a>
+</div>
+
 
         </div>
 
