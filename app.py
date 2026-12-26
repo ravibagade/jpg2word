@@ -25,7 +25,7 @@ st.write("Convert images into editable Word documents.")
 
 tab1, tab2 = st.tabs([
     "🖼️ JPG to Word Converter",
-    "🤖 AI VTU Question Paper Solver"
+    "AI VTU Question Paper Solver"
 ])
 
 
