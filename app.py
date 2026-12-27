@@ -84,7 +84,7 @@ with tab1:
 
 with tab2:
 
-    st.header("🤖 AI VTU Question Paper Solver")
+    st.header("AI VTU Question Paper Solver")
 
     st.write(
         "Upload your VTU question paper and get answers "
