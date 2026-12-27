@@ -1,4 +1,3 @@
-
 import streamlit as st
 import pytesseract
 import base64
